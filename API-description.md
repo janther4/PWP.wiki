@@ -158,7 +158,7 @@ While the Fake Store API is designed for use by customer-facing clients, our API
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
-|:API Description: |:Both:|:1:|
-|:Main concepts:|:Both:|:1:| 
-|:API uses:|:Both:|:1:| 
-|:Related Work:|:Both:|:0.5:| 
+|API Description|Both|1|
+|Main concepts|Both|1| 
+|API uses|Both|1| 
+|Related Work|Both|0.5| 
