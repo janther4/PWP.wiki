@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: The API is designed to simplify the inventory management process within a retail environment. Its primary function is to handle real-time tracking, updating, and maintenance of product inventories, acting as a bridge between inventory data and client applications. While it doesn't cover all aspects of retail operations, it focuses specifically on inventory related tasks, making it a specialized component within a larger retail management system. Its integration ensures efficient and accurate inventory control, helping maintain product availability, optimize stock levels, and improve overall sales performance.
 
 ---
 
@@ -89,7 +89,11 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+:pencil2: The API allows users to access, add, and update the content of an online store catalog, which includes customer information and their product orders. Each order contains products, each with a stock quantity available in the warehouse.
+
+Customer data and order history are stored in the catalog. The API supports GET, POST, PUT, and DELETE methods for interacting with the data. Communication with the API is done via HTTP requests, and the backend is built using Python and the Flask framework to manage data stored in an SQLite database.
+
+The database stores product details such as product ID, description, price, and quantity. Information retrieved from the database is returned in JSON format, which the client then processes into readable content.
 
 ---
 
@@ -107,7 +111,11 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: Client: Online Storefront A web-based interface that allows customers to browse the catalog, search for products, place orders, and view order history. It uses the Web API to:
+
+GET: Retrieve product details and order history. POST: Create new orders. PUT: Update shopping cart contents. The API responds with JSON data, which the client processes into a user-friendly format. Service: Inventory Management System A system that keeps the warehouse inventory synchronized with the API. It ensures:
+
+Monitoring and updating stock levels. Automatically adjusting inventory for new shipments. Removing out-of-stock products. It uses the Web API with GET requests for stock data and PUT/DELETE requests to update or remove products, ensuring accurate catalog data and smooth operations.
 
 
 
@@ -131,7 +139,11 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+:pencil2: [Fake Store](https://fakestoreapi.com/) API provides an interface between a web application, the backend of an online store, and its database. It serves a similar purpose to our planned API and is commonly used for developing and testing e-commerce applications.
+
+The Fake Store API follows REST principles and supports all HTTP methods: GET, POST, PUT, PATCH, and DELETE.
+
+While the Fake Store API is designed for use by customer-facing clients, our API will be primarily used by a sales application, making the client for our API different from those typically using the Fake Store API.
 
 ---
 
@@ -139,16 +151,14 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+:pencil: We used ChatGPT to summarise our thoughts and rephrase some sentences. 
 
 ---
 
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|:API Description: |:Both:|:1:|
+|:Main concepts:|:Both:|:1:| 
+|:API uses:|:Both:|:1:| 
+|:Related Work:|:Both:|0.5| 
