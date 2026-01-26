@@ -95,6 +95,57 @@ Customer data and order history are stored in the catalog. The API supports GET,
 
 The database stores product details such as product ID, description, price, and quantity. Information retrieved from the database is returned in JSON format, which the client then processes into readable content.
 
+flowchart LR
+    %% ===== Top: API capabilities =====
+    subgraph API_Operations[API Operations]
+        OP1["GET: Fetch product / customer / order / stock info"]
+        OP2["POST: Add product / customer / stock"]
+        OP3["PUT: Update product / customer / stock info"]
+        OP4["DELETE: Delete product, customer info, stock, order"]
+    end
+
+    %% ===== Data Models =====
+    subgraph Models[Data Models]
+        CUSTOMER["CUSTOMER\n{\n id\n firstName\n lastName\n email\n phone\n}"]
+        ORDER["ORDER\n{\n id\n customerId\n created_at\n}"]
+        PRODUCT_ORDER["PRODUCT_ORDER\n{\n id\n orderId\n productId\n quantity\n}"]
+        PRODUCT["PRODUCT\n{\n id\n name\n desc\n price\n}"]
+        STOCK["STOCK\n{\n productId\n quantity\n}"]
+    end
+
+    %% ===== Main Components =====
+    Client[Client]
+
+    API["API\n(Python + Flask)"]
+
+    DB[(DB\nSQLite)]
+
+    %% ===== Communication =====
+    Client -->|HTTP + URL\nJSON| API
+    API -->|JSON| Client
+
+    API -->|SQL query| DB
+    DB -->|Result set| API
+
+    %% ===== Client → API routes =====
+    Client -.->|"POST /products/add\n/<customer>/<order>/"| API
+    Client -.->|"PATCH /storage/{product}"| API
+    Client -.->|"DELETE /storage/{product}"| API
+    Client -.->|"GET /products/{product}\n/storage\n/customer\n/order"| API
+
+    %% ===== API → DB actions =====
+    API -->|INSERT Order / Product| DB
+    API -->|UPDATE Product / Stock| DB
+    API -->|DELETE Product| DB
+    API -->|SELECT Product / Stock| DB
+
+    %% ===== Logical relations =====
+    CUSTOMER --> ORDER
+    ORDER --> PRODUCT_ORDER
+    PRODUCT --> PRODUCT_ORDER
+    PRODUCT --> STOCK
+
+
 ---
 
 ## API consumers
