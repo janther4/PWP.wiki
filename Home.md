@@ -2,9 +2,7 @@
 |:--------------------------------------: |:----                      
 |**WebStore** |     |                       
 |Jani Nivalainen|          |                 
-|Reko Tornberg|          |                
-|Author 3 name|          |                   
-|Author 4 name|          |                               
+|Reko Tornberg|          |                                             
 |Evaluation mode |       |
 |API repo|               |
 |Client Repo|            |
