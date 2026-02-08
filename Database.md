@@ -108,6 +108,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 | status | TEXT | NOT NULL | Order status | CHECK(status IN ('placed','paid','cancelled')) | |
 | created_at | TEXT | NOT NULL | Creation timestamp | DEFAULT CURRENT_TIMESTAMP | |
 
+
+![alt](https://github.com/janther4/PWP/blob/main/documents/pwp-diagram.png)
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ---
