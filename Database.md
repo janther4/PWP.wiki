@@ -82,7 +82,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 User: The users table is to record basic details about customers who have made product orders. 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 | id | INTEGER | NOT NULL | User identifier | PRIMARY KEY, AUTOINCREMENT | PK |
 | email | TEXT | NOT NULL | User email address | UNIQUE | |
 | name | TEXT | NOT NULL | User full name | | |
@@ -91,7 +90,6 @@ User: The users table is to record basic details about customers who have made p
 Product: List details of products, stock keeping unit and quantity included in this.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 | id | INTEGER | NOT NULL | Product identifier | PRIMARY KEY, AUTOINCREMENT | PK |
 | sku | TEXT | NOT NULL | Product SKU | UNIQUE | |
 | product_name | TEXT | NOT NULL | Product name | | |
@@ -103,7 +101,6 @@ Product: List details of products, stock keeping unit and quantity included in t
 Order: List orders and explain what the order is for.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 | id | INTEGER | NOT NULL | Order identifier | PRIMARY KEY, AUTOINCREMENT | PK |
 | user_id | INTEGER | NOT NULL | User who placed the order | | FK → users(id) |
 | product_id | INTEGER | NOT NULL | Ordered product | | FK → products(id) |
