@@ -78,13 +78,37 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ---
 
 :pencil2: *The table can have the following structure*
-
+User: The users table is to record basic details about customers who have made product orders. 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+| id | INTEGER | NOT NULL | User identifier | PRIMARY KEY, AUTOINCREMENT | PK |
+| email | TEXT | NOT NULL | User email address | UNIQUE | |
+| name | TEXT | NOT NULL | User full name | | |
+| created_at | TEXT | NOT NULL | Creation timestamp | DEFAULT CURRENT_TIMESTAMP | |
+
+Product: List details of products, stock keeping unit and quantity included in this.
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+| id | INTEGER | NOT NULL | Product identifier | PRIMARY KEY, AUTOINCREMENT | PK |
+| sku | TEXT | NOT NULL | Product SKU | UNIQUE | |
+| product_name | TEXT | NOT NULL | Product name | | |
+| description | TEXT | NULL | Product description | | |
+| price | REAL | NOT NULL | Product price | CHECK(price >= 0) | |
+| stock_quantity | INTEGER | NOT NULL | Available stock | DEFAULT 0, CHECK(stock_quantity >= 0) | |
+| created_at | TEXT | NOT NULL | Creation timestamp | DEFAULT CURRENT_TIMESTAMP | |
+
+Order: List orders and explain what the order is for.
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+| id | INTEGER | NOT NULL | Order identifier | PRIMARY KEY, AUTOINCREMENT | PK |
+| user_id | INTEGER | NOT NULL | User who placed the order | | FK → users(id) |
+| product_id | INTEGER | NOT NULL | Ordered product | | FK → products(id) |
+| quantity | INTEGER | NOT NULL | Ordered quantity | CHECK(quantity > 0) | |
+| status | TEXT | NOT NULL | Order status | CHECK(status IN ('placed','paid','cancelled')) | |
+| created_at | TEXT | NOT NULL | Creation timestamp | DEFAULT CURRENT_TIMESTAMP | |
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
@@ -135,8 +159,5 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 # Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Database design|Both|2.5| 
+|Database Implementation|Both|3.5| 
