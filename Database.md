@@ -79,7 +79,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table can have the following structure*
 
-User: The users table is to record basic details about customers who have made product orders. 
+**User**: The users table is to record basic details about customers who have made product orders. 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 | id | INTEGER | NOT NULL | User identifier | PRIMARY KEY, AUTOINCREMENT | PK |
@@ -87,7 +87,7 @@ User: The users table is to record basic details about customers who have made p
 | name | TEXT | NOT NULL | User full name | | |
 | created_at | TEXT | NOT NULL | Creation timestamp | DEFAULT CURRENT_TIMESTAMP | |
 
-Product: List details of products, stock keeping unit and quantity included in this.
+**Product**: List details of products, stock keeping unit and quantity included in this.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 | id | INTEGER | NOT NULL | Product identifier | PRIMARY KEY, AUTOINCREMENT | PK |
@@ -98,7 +98,7 @@ Product: List details of products, stock keeping unit and quantity included in t
 | stock_quantity | INTEGER | NOT NULL | Available stock | DEFAULT 0, CHECK(stock_quantity >= 0) | |
 | created_at | TEXT | NOT NULL | Creation timestamp | DEFAULT CURRENT_TIMESTAMP | |
 
-Order: List orders and explain what the order is for.
+**Order**: List orders and explain what the order is for.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 | id | INTEGER | NOT NULL | Order identifier | PRIMARY KEY, AUTOINCREMENT | PK |
