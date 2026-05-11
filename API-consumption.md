@@ -84,7 +84,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 
-:pencil2: [architecture-production.png](https://github.com/janther4/PWP/blob/main/documents/architecture-production.png)
+:pencil2: [architecture-production.png](https://github.com/janther4/PWP/blob/main/documents/use-case-diagram.png)
 
 ---
 
@@ -266,7 +266,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil: [PlantUML](https://plantuml.com/) was used to make the architecture diagram. Also auxiliary service was fully implemented with Copilot, but idea came from us. 
+:pencil: [PlantUML](https://plantuml.com/) was used to make the use case diagram. :D Also auxiliary service was fully implemented with Copilot, but idea came from us. 
 
 ---
 
