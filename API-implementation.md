@@ -62,9 +62,9 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |Product collection|  /api/products/ | List products, create product|  GET, POST| Yes |
 |Order item|  /api/orders/int:order_id/ | Retrieve, replace or delete order(restore stock)|  GET, PUT, DELETE|  Yes|
 |Order collection|  /api/orders/ | List orders, create order(deduct stock)|  GET, POST|  Yes|
-|Category item| /api/categories/int:category_id| Retrieve, replace or delete category|  GET, PUT, DELETE| Yes|
+|Category item| /api/categories/int:category_id/| Retrieve, replace or delete category|  GET, PUT, DELETE| Yes|
 |Category collection| /api/categories/| Lists categoriess, create category| GET, POST | Yes|
-|Supplier item| /api/suppliers/int:supplier_id| Retrieve, replace or delete supplier | GET, PUT, DELETE| Yes|
+|Supplier item| /api/suppliers/int:supplier_id/| Retrieve, replace or delete supplier | GET, PUT, DELETE| Yes|
 |Supplier collection| /api/suppliers/| Lists suppliers, create supplier | GET, POST| Yes|
 
 
@@ -161,8 +161,11 @@ Explain briefly how your API meets REST principles. Focus specially in presentin
 ---
 
 :pencil2: **Addressability:** Every resource has a unique resource identifier (URI). E.g. Every product can be accessed via /api/products/<product_id>/. 
+
 **Uniform Interface:** Uses standard HTTP and status codes for CRUD, GET for read, POST for create, PUT for replace and DELETE for delete. 
+
 **Statelessness:** Each request carries all needed info to perform the desired operation. E.g. POST /api/orders/ with {"user_id":1,"product_id":2,"quantity":3} contains everything to create an order.
+
 **Connectedness:**
 
 
@@ -210,10 +213,13 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: User schema: requires "email" and "name" as non-empty strings. Emails are checked for length or that is exists because of keeping it simple.
-Product schema: requires "sku", "product_name" and "price"; "description" can be string or null; "stock_quantity" is >= 0. Price uses >= 0 to avoid negative prices, SKU and product_name are required and checked for uniqueness at insert/update.
-Order schema: requires "user_id", "product_id", "quantity" (>= 1); "status" is optional on create but when required must be one of ["placed","paid","cancelled"]. Quantity minimum 1 prevents zero/negative orders.
-Category and Supplier schemas: require a non-empty "name" and optional "description" (string or null). Keep them simple.
+:pencil2: **User schema:** requires "email" and "name" as non-empty strings. Emails are checked for length or that is exists because of keeping it simple.
+
+**Product schema:** requires "sku", "product_name" and "price"; "description" can be string or null; "stock_quantity" is >= 0. Price uses >= 0 to avoid negative prices, SKU and product_name are required and checked for uniqueness at insert/update.
+
+**Order schema:** requires "user_id", "product_id", "quantity" (>= 1); "status" is optional on create but when required must be one of ["placed","paid","cancelled"]. Quantity minimum 1 prevents zero/negative orders.
+
+**Category and Supplier schemas:** require a non-empty "name" and optional "description" (string or null). Keep them simple.
 
 
 ---
