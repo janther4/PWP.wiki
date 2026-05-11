@@ -166,7 +166,7 @@ Explain briefly how your API meets REST principles. Focus specially in presentin
 
 **Statelessness:** Each request carries all needed info to perform the desired operation. E.g. POST /api/orders/ with {"user_id":1,"product_id":2,"quantity":3} contains everything to create an order.
 
-**Connectedness:**
+**Connectedness:** Responses include hypermedia links/controls. E.g. GET /api/products/ returns @controls like "self" and "product:add-product", and each product item includes controls such as "self", "edit" and "delete" 
 
 
 ---
