@@ -59,7 +59,11 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+:pencil2: This project is a web store backend with a GUI client. Main goal is to provide a clean building of a RESTful API, while also being useful for very basic inventory and order management. An user would like to use this because it offers a simple way to manage products, customers and orders through an API while also having a desktop client ready to use.
+
+The client has different tabs for Users, Products and Orders. Each tab has a table view with all the necessary columns. Top of the page are buttons for different actions for example adding/deleting an user or product.
+
+Core operations include: GET, POST, PUT, DELETE
 
 ---
 
@@ -101,7 +105,9 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2: Layout of users tab, others are the same style.
+
+![alt](https://github.com/janther4/PWP/blob/main/documents/pwp-diagram.png)
 
 ---
 
@@ -121,7 +127,10 @@ Draw the screen workflow of your client (show the possible screens that you can 
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2: 
+
+
+
 
 ## Client implementation
 
@@ -154,7 +163,23 @@ Draw the screen workflow of your client (show the possible screens that you can 
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+:pencil2: 
+
+****Users:****
+
+![alt](https://github.com/janther4/PWP/blob/main/documents/gui_users.png)
+
+****Products:****
+
+![alt](https://github.com/janther4/PWP/blob/main/documents/gui_products.png)
+
+****Add products:****
+
+![alt](https://github.com/janther4/PWP/blob/main/documents/gui_addproduct.png)
+
+****Orders:****
+
+![alt](https://github.com/janther4/PWP/blob/main/documents/gui_placeorder.png)
 
 ---
 
@@ -248,8 +273,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|API Client|Jani|3| 
+|Auxiliary service|Reko|3| 
+|Documentation|Both|2| 
 |||| 
