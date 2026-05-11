@@ -68,7 +68,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>Put the link to your API documentation here</em>
+:pencil2: <em>http://127.0.0.1:5000/docs/</em>
 
 
 ---
