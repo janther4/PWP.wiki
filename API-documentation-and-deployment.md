@@ -118,52 +118,52 @@ List all components you are using and a description of the role and functionalit
 :pencil2: 
 **Flask:** Backend web framework that runs the API and routes requests. 
 
-    __Why:__ Core web app runtime for API and static file hosting
+    Why: Core web app runtime for API and static file hosting
 
-    __Alternatives:__ Django, FastAPI
+    Alternatives: Django, FastAPI
 
 **Flask-RESTful:** Toolkit for Resource classes and mapping them to routes. 
 
-    __Why:__ REST structure and endpoint organization.
+    Why: REST structure and endpoint organization.
 
-    __Alternatives:__ FastAPI routers, Django REST framework.
+    Alternatives: FastAPI routers, Django REST framework.
 
 
 **Flask-SQLAlchemy:** Model definitions and DB session management.
 
-    __Why:__ Safe and structured DB access.
+    Why: Safe and structured DB access.
 
-    __Alternatives:__ Raw SQL, Django ORM
+    Alternatives: Raw SQL, Django ORM
 
 **SQLite:** Stores application data (users, products, orders, etc.)
 
-    __Why:__ Lightweight
+    Why: Lightweight
 
-    __Alternatives:__ PostgreSQL
+    Alternatives: PostgreSQL
 
 **Auxiliary service:** Separate service that consumes the main API and exposes /summary/
 
-    __Why:__ “auxiliary service interacting with API” requirement.
+    Why: auxiliary service interacting with API -requirement.
 
-    __Alternatives:__ Background worker.
+    Alternatives:Background worker.
 
 **Docker:** Containerized deployment of webstore and auxiliary service.
 
-    __Why:__ Reproducable environment and easy VPS deployment.
+    Why: Reproducable environment and easy VPS deployment.
 
-    __Alternatives:__ Kubernetes.
+    Alternatives: Kubernetes
 
 **PySide6 desktop client:** GUI client for interacting with API from desktop.
 
-    __Why:__ Additional client interface
+    Why: Additional client interface
 
-    __Alternatives:__ Tkinter, web-only client
+    Alternatives: Tkinter, web-only client
 
 **Pytest:** Runs automated tests
 
-    __Why:__ Regression safety and requirement verification
+    Why: Regression safety and requirement verification
 
-    __Alternatives:__ unittest
+    Alternatives: unittest
 
 ---
 
