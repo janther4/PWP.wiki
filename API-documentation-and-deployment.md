@@ -118,7 +118,7 @@ List all components you are using and a description of the role and functionalit
 :pencil2: 
 **Flask:** Backend web framework that runs the API and routes requests. 
 
-    **Why:** Core web app runtime for API and static file hosting
+    Why: Core web app runtime for API and static file hosting
 
     Alternatives: Django, FastAPI
 
@@ -205,7 +205,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 
 ---
 
-:pencil: GitHub Copilot for iterative development.
+:pencil: GitHub Copilot for iterative development as well as finding alternatives for components used for this project.
 
 ---
 
