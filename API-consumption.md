@@ -84,7 +84,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
+:pencil2: [architecture-production.png](https://github.com/janther4/PWP/blob/main/documents/architecture-production.png)
 
 ---
 
@@ -203,7 +203,7 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: Our auxiliary service is a /summary/ endpoint that takes the data from the webstore and gives total number of users, products, orders and inventory value. 
 
 ---
 
@@ -266,7 +266,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+:pencil: [PlantUML](https://plantuml.com/) was used to make the architecture diagram. Also auxiliary service was fully implemented with Copilot, but idea came from us. 
 
 ---
 
