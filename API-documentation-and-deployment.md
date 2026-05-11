@@ -68,7 +68,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>http://127.0.0.1:5000/docs/</em>
+:pencil2: <em>[API documentation](http://62.238.24.78:5000/docs/)</em>
 
 
 ---
@@ -115,7 +115,11 @@ List all components you are using and a description of the role and functionalit
 
 ---
 
-:pencil2: *Add your text here*
+:pencil2: **Flask:** Web framework that runs the API and routes requests. Alternatives: Django, FastAPI
+
+**Flask-RESTful:** Toolkit for Resource classes and mapping them to routes. 
+
+**Flask-SQLAlchemy:** ORM and DB session management
 
 ---
 
@@ -157,14 +161,14 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+:pencil: GitHub Copilot for iterative development.
 
 ---
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
+|API Documentation|Both|3| 
+|API Deployment|Both|5| 
 |||| 
-|||| 
-|||| 
-|||| 
+||||
