@@ -95,7 +95,7 @@ You must provide an architecture diagram of the system ready for production depl
 
 ---
 
-:pencil2: *Add your diagram here*
+:pencil2: [architecture-production.png](https://github.com/janther4/PWP/blob/main/documents/architecture-production.png)
 
 ---
 
