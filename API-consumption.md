@@ -107,7 +107,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 :pencil2: Layout of users tab, others are the same style.
 
-![alt](https://github.com/janther4/PWP/blob/main/documents/pwp-diagram.png)
+![alt](https://github.com/janther4/PWP/blob/main/documents/gui_layout.png)
 
 ---
 
