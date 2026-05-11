@@ -84,7 +84,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 
-:pencil2: [architecture-production.png](https://github.com/janther4/PWP/blob/main/documents/use-case-diagram.png)
+:pencil2: [use-case-diagram.png](https://github.com/janther4/PWP/blob/main/documents/use-case-diagram.png)
 
 ---
 
