@@ -262,14 +262,14 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+:pencil: GitHub Copilot for iterative development and making the necessary docstrings.
 
 ---
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Implementation|Both|16| 
-|Documentation|Both|4| 
+|API Implementation|Both|13| 
+|API Documentation|Both|4| 
 
 
