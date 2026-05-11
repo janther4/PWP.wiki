@@ -118,7 +118,7 @@ List all components you are using and a description of the role and functionalit
 :pencil2: 
 **Flask:** Backend web framework that runs the API and routes requests. 
 
-    Why: Core web app runtime for API and static file hosting
+    **Why:** Core web app runtime for API and static file hosting
 
     Alternatives: Django, FastAPI
 
