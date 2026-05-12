@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+:pencil2: Reko Tornberg
 
 ---
 ## Future Work
@@ -67,7 +67,8 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: If I continued this project, I’d add user authentication so not everyone can modify data. Also tighten API protection with rate limiting. Some of the docstrings and comments could be expanded so the code explains itself better. I’d also replace numeric IDs with UUIDs for better safety and uniqueness.
+
 
 ---
 
@@ -87,7 +88,9 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+:pencil2: The biggest lesson was to plan earlier, especially the API testing. If I started again I'd implement the tests after each feature. 
+
+I’d improve the database by using real datetime types instead of strings. I would also add endpoints like orders for a specific user and not just all orders.
 
 ---
 
@@ -108,7 +111,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: No major difficulties.
+
+Database designing was one of the easy parts as it has been covered by other courses.
 
 ---
 
@@ -128,7 +133,11 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: Good ideas for the project are introduced in the wiki and also reference projects in lovelace.
+
+I don't like the meeting but understand that it's useful for feedback during the course. 
+
+Freedom of the project design is nice as well as the hands-on focus instead of heavy theory.
 
 ---
 
