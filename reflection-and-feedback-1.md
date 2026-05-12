@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+:pencil2: Jani Nivalainen
 
 ---
 ## Future Work
@@ -67,7 +67,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: Add authentication as currently anyone could access and change the data. Improve the docstrings on some of the files to tell more about what the individual pieces do on this API project. As discussed on the meeting, also some rate limiting could be implemented to protect the server from overload. 
+
+For client I would improve the design for example the product editing is quite clunky at the moment. Also for the API the orders should not be just plain ID's but UUID's.
 
 ---
 
@@ -87,7 +89,9 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+:pencil2: One thing I would focus on the most is planning the whole design of the API and set up testing from early on. 
+
+I would focus on improving the database and some of the behaviour of requests. For example database datetime should be with python library datetime not plain strings. Also could do a GET request for an order of a specific user and not just all users. 
 
 ---
 
@@ -108,7 +112,12 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: 
+Time management was one of the main challenges as we ended up doing most of the work just before the final deadline. 
+
+Easiest part of the project is the CRUD endpoints as they are very straightforward with Flask once we had the models ready. Adding new simple endpoints was easy once the pattern was set then it was mostly copy paste. Also the client layout changes was quite easy once we had the basic UI ready. Small improvements on the client felt easy.
+
+Documentation started to lack behind the code so that was kind of difficult to improve later on. Not that many difficulties other than the basics related to software development. 
 
 ---
 
@@ -128,7 +137,11 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: I like the schedule of the course in general. It has enough time in between the deadlines to complete everything needed and not too much lectures or anything. 
+
+Should NOT be changed is the freedom of the project topic, while we did a very basic and boring design, some might do a more useful or interesting topics for the course. 
+
+
 
 ---
 
